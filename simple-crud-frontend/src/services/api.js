@@ -1,10 +1,7 @@
 import axios from 'axios';
 
-const serverPort = 8080;
-const serverBaseUrl = "http://localhost";
-
 const api = axios.create({
-  baseURL: `${serverBaseUrl}:${serverPort}`
+  baseURL: process.env.REACT_APP_API_URL || "http://localhost:8080"
 });
 
 export default api;
